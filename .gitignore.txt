@@ -1,0 +1,8 @@
+# Java compiled files
+*.class
+
+# Output files
+output.txt
+
+# Executables
+*.exe
